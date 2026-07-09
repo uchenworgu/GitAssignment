@@ -1,1 +1,3 @@
-This is my Git Assignment.
+David is a boy
+David is a smart boy
+David is a tall boy
