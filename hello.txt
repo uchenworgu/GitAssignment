@@ -1,1 +1,3 @@
-This is my Git Assignment.
+John is a boy
+John is a bad boy 
+John is a silly boy
